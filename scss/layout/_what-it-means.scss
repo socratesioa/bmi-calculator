@@ -1,0 +1,42 @@
+@use '../abstracts' as *;
+
+#what-it-means {
+    display: grid;
+    gap: 48px;
+    margin-top: 64px;
+    @include respond(medium, min) {
+        grid-template-columns: auto 1fr;
+        gap: 72px;
+        margin-top: 88px;
+        padding-right: 43px;
+        margin-bottom: 96px;
+        align-items: center;
+    }
+    @include respond(xl, min) {
+        max-width: 1160px;
+        margin: 0 auto;
+        padding: 0;
+        gap: unset;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 50px;
+        margin-bottom: 86px;
+        position: relative;
+    }
+}
+
+.what-it-means-text {
+    display: grid;
+    gap: 32px;
+    padding: 0 23.5px;
+    margin-bottom: 61.61px;
+    @include respond(medium, min) {
+        padding: 0;
+        margin-bottom: 0;
+    }
+    @include respond(xl, min) {
+        max-width: 465px;
+        margin-top: 184px;
+    }
+}

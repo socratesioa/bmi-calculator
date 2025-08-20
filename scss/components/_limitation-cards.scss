@@ -1,0 +1,24 @@
+@use '../abstracts' as *;
+@use '../base/typography' as typo;
+
+.limitations-card {
+    display: grid;
+    gap: 16px;
+    padding: 24px;
+    box-shadow: 16px 32px 56px 0 hsla(211, 40%, 69%, 0.25);
+    border-radius: 16px;
+    background-color: $clr-white;
+    @include respond(small, min) {
+        padding: 32px;
+    }
+    @include respond(xl, min) {
+        width: 365px;
+    }
+}
+
+.limitations-subheading {
+    @include text-preset(typo.$text-preset-5);
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}

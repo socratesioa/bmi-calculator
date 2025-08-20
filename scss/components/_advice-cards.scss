@@ -1,0 +1,23 @@
+@use '../abstracts' as *;
+
+.advice-card {
+    display: grid;
+    gap: 32px;
+    @include respond(small, min) {
+        grid-template-columns: 64px auto;
+        gap: 40px;
+        align-items: center;
+    }
+    @include respond(large, min) {
+        display: flex;
+        flex-direction: column;
+        gap: 48px;
+        align-items: flex-start;
+    }
+}
+
+.advice-text {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}

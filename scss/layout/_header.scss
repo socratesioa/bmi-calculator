@@ -1,0 +1,42 @@
+@use '../abstracts' as *;
+
+header {
+    position: relative;
+}
+
+.hero-container {
+    display: grid;
+    gap: 32px;
+    justify-items: center;
+    text-align: center;
+    padding: 32px 24px 218px 24px;
+    background: linear-gradient(to right, hsla(183, 95%, 92%, 0), hsla(216, 95%, 92%, 1));
+    border-radius: 0 0 35px 35px;
+    @include respond(small, min) {
+        gap: 40px;
+        padding: 32px 40px 326px 40px;
+    }
+    @include respond(xl, min) {
+        width: 1002px;
+        padding: 88px 397px 221px 140px;
+        justify-items: left;
+        text-align: left;
+        gap: 0;
+        
+    }
+}
+
+.calculator-wrapper {
+    padding: 0 24px;
+    @include respond(small, min) {
+        padding: 0 40px;
+    }
+    @include respond(xl, min) {
+        max-width: 564px;
+        height: fit-content;
+        position: absolute;
+        top: 176px;
+        left: 736px;
+        padding: 0;
+    }
+}

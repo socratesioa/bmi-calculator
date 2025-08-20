@@ -1,0 +1,104 @@
+@use '../abstracts' as *;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+$font-body: "Inter", sans-serif;
+
+$text-preset-1: (
+    family: $font-body,
+    size: 64px,
+    lineHeight: 1.1,
+    letterSpacing: -0.05em,
+    weight: 600,
+);
+
+$text-preset-2: (
+    family: $font-body,
+    size: 48px,
+    lineHeight: 1.1,
+    letterSpacing: -0.05em,
+    weight: 600,
+);
+
+$text-preset-3: (
+    family: $font-body,
+    size: 32px,
+    lineHeight: 1.1,
+    letterSpacing: -0.05em,
+    weight: 600,
+);
+
+$text-preset-4: (
+    family: $font-body,
+    size: 24px,
+    lineHeight: 1.2,
+    letterSpacing: -0.05em,
+    weight: 600,
+);
+
+$text-preset-5: (
+    family: $font-body,
+    size: 20px,
+    lineHeight: 1.2,
+    letterSpacing: -0.05em,
+    weight: 600,
+);
+
+$text-preset-6-semibold: (
+    family: $font-body,
+    size: 16px,
+    lineHeight: 1.5,
+    letterSpacing: 0,
+    weight: 600,
+);
+
+$text-preset-6-regular: (
+    family: $font-body,
+    size: 16px,
+    lineHeight: 1.5,
+    letterSpacing: 0,
+    weight: 400,
+);
+
+$text-preset-7-bold: (
+    family: $font-body,
+    size: 14px,
+    lineHeight: 1.5,
+    letterSpacing: 0,
+    weight: 700,
+);
+
+$text-preset-7-regular: (
+    family: $font-body,
+    size: 14px,
+    lineHeight: 1.5,
+    letterSpacing: 0,
+    weight: 400,
+);
+
+h1 {
+    @include text-preset($text-preset-2);
+    color: $clr-body-dark;
+    @include respond(xl, min) {
+        @include text-preset($text-preset-1);
+        margin-bottom: 32px;
+    }
+}
+
+h2 {
+    @include text-preset($text-preset-3);
+    color: $clr-body-dark;
+    @include respond(xl, min) {
+        @include text-preset($text-preset-2);
+    }
+}
+
+h3 {
+    @include text-preset($text-preset-4);
+    color: $clr-body-dark;
+}
+
+p {
+    @include text-preset($text-preset-6-regular);
+    color: $clr-body-main;
+}
